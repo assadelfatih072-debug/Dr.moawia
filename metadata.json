@@ -1,0 +1,8 @@
+{
+  "name": "Biochemistry Quiz",
+  "description": "A 100-question multiple choice quiz testing knowledge of proteins and vitamins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
